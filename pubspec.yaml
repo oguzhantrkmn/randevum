@@ -1,0 +1,77 @@
+name: randevu_app
+description: "Randevum - Mikro İşletmeler için Randevu & Tahsilat SaaS MVP"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.17
+  shimmer: ^3.0.0
+  animated_bottom_navigation_bar: ^1.4.0
+  flutter_animate: ^4.5.2
+  cached_network_image: ^3.4.1
+  flutter_staggered_animations: ^1.1.1
+  lottie: ^3.3.1
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Network
+  dio: ^5.7.0
+  pretty_dio_logger: ^1.4.0
+
+  # Storage
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+
+  # Calendar
+  table_calendar: ^3.2.0
+  syncfusion_flutter_calendar: ^29.1.39
+
+  # Forms & Validation
+  flutter_form_builder: ^10.3.0
+  form_builder_validators: ^11.1.0
+
+  # Utils
+  intl: ^0.20.0
+  uuid: ^4.5.1
+  equatable: ^2.0.7
+  json_annotation: ^4.9.0
+  freezed_annotation: ^2.4.4
+  url_launcher: ^6.3.1
+  flutter_local_notifications: ^18.0.1
+  permission_handler: ^11.4.0
+
+  # Stripe
+  flutter_stripe: ^11.4.0
+  image_picker: ^1.2.1
+  geolocator: ^14.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.14
+  json_serializable: ^6.9.4
+  freezed: ^2.5.8
+  riverpod_generator: ^2.6.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
